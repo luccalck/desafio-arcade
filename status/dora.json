@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T00:32:24.977Z",
+  "generatedAt": "2026-12-25T06:59:39.041Z",
   "period": {
-    "from": "2026-12-11T00:32:23Z",
-    "to": "2026-12-25T00:32:23Z"
+    "from": "2026-12-11T06:59:37Z",
+    "to": "2026-12-25T06:59:37Z"
   },
   "metrics": {
     "deploymentFrequency": {
